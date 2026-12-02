@@ -9,7 +9,7 @@ cpolar 隧道地址 ──jenkins_tunnel_sync.py──> POST /update-tunnel ─�
 GitHub Webhook ──> POST /github-webhook/ ──> Worker ──读 KV──> Jenkins (/github-webhook/)
 ```
 
-同步脚本的凭据、参数、后台运行与排障说明见 [jenkins_tunnel_sync.README.md](jenkins_tunnel_sync.README.md)。
+同步脚本的凭据、参数、后台运行与排障说明见 [jenkins_tunnel_sync](https://github.com/Lawwaikit/jenkins_tunnel_sync)
 
 ## 技术栈
 
